@@ -1,6 +1,4 @@
-<img src="assets/network.svg" width="100%" alt="Pedro Sousa, Cascais, Portugal">
-
-I’m a student in Cascais. I built the portal we use to run debates at SJSMUN. I also use open data to study walking and public transport in Portugal.
+<img src="assets/network.svg" width="100%" alt="Pedro Sousa. Student in Cascais, Portugal. Open data, civic projects and Model UN.">
 
 ## Projects
 
@@ -8,7 +6,7 @@ I’m a student in Cascais. I built the portal we use to run debates at SJSMUN. 
 
 <p align="center">
   <a href="https://last-train-home-pt.vercel.app/"><img src="assets/last-train.svg" width="49%" alt="Last Train Home. See how far you can travel after a concert in Lisbon or Porto."></a>
-  <a href="https://the-bench-project-cascais.vercel.app/"><img src="assets/bench.svg" width="49%" alt="The Bench Project. Compare gaps between public benches on walking routes in Cascais."></a>
+  <a href="https://the-bench-project-cascais.vercel.app/"><img src="assets/bench.svg" width="49%" alt="The Bench Project. On the stretch studied between Cascais and Estoril, the proposed plan would reduce the longest gap between mapped benches from 907 m to 240 m."></a>
 </p>
 <p align="center">
   <a href="https://conheceosteusdireitos.vercel.app/"><img src="assets/direitos.svg" width="49%" alt="Conhece os Teus Direitos. Look up Portuguese law in English or Portuguese, with sources and contacts."></a>
