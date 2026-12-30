@@ -1,19 +1,29 @@
-## Getting around Portugal on foot and by public transport
+<img src="assets/network.svg" width="100%" alt="Pedro Sousa, Cascais, Portugal">
 
-I’m Pedro, a student in Cascais interested in how local policy shapes everyday journeys. I build maps to test what changes when a city moves one departure or adds a few benches.
+I’m a student in Cascais. I built the portal we use to run debates at SJSMUN. I also use open data to study walking and public transport in Portugal.
 
-### [Last Train Home](https://last-train-home-pt.vercel.app/)
+## Projects
 
-If a concert ends ten minutes late, who misses the last connection home? Pick a venue in Lisbon or Porto and compare how far you can travel before and after a timetable change.
+<a href="https://portal.sjsmun.com/"><img src="assets/sjsmun.svg" width="100%" alt="SJSMUN Portal. Draft resolutions, submit amendments and follow live debate at St. Julian’s Model United Nations."></a>
 
-[Explore the map](https://last-train-home-pt.vercel.app/) · [Routing method and code](https://github.com/PedroMariaSousa8/last-train-home#method)
+<p align="center">
+  <a href="https://last-train-home-pt.vercel.app/"><img src="assets/last-train.svg" width="49%" alt="Last Train Home. See how far you can travel after a concert in Lisbon or Porto."></a>
+  <a href="https://the-bench-project-cascais.vercel.app/"><img src="assets/bench.svg" width="49%" alt="The Bench Project. Compare gaps between public benches on walking routes in Cascais."></a>
+</p>
+<p align="center">
+  <a href="https://conheceosteusdireitos.vercel.app/"><img src="assets/direitos.svg" width="49%" alt="Conhece os Teus Direitos. Look up Portuguese law in English or Portuguese, with sources and contacts."></a>
+  <a href="https://curiosior.vercel.app/"><img src="assets/curiosior.svg" width="49%" alt="Curiosior. Find humanities books, courses and opportunities by subject, region or period."></a>
+</p>
 
-### [The Bench Project](https://the-bench-project-cascais.vercel.app/)
+<details>
+<summary>Project links and source code</summary>
 
-Where would a new bench make the biggest difference? Compare proposals across Cascais’s four parishes and see how they change the distance people walk between places to rest.
+- [SJSMUN Portal](https://portal.sjsmun.com/) · Draft resolutions, submit amendments and follow live debate at St. Julian’s Model United Nations.
+- [Last Train Home](https://last-train-home-pt.vercel.app/) · See how far you can travel after a concert in Lisbon or Porto. [Routing engine](https://github.com/PedroMariaSousa8/last-train-home)
+- [The Bench Project](https://the-bench-project-cascais.vercel.app/) · Compare gaps between public benches on walking routes in Cascais. [Seating model](https://github.com/PedroMariaSousa8/the-bench-project)
+- [Conhece os Teus Direitos](https://conheceosteusdireitos.vercel.app/) · Look up Portuguese law in English or Portuguese, with sources and contacts.
+- [Curiosior](https://curiosior.vercel.app/) · Find humanities books, courses and opportunities by subject, region or period.
 
-[Explore the map](https://the-bench-project-cascais.vercel.app/) · [Model and code](https://github.com/PedroMariaSousa8/the-bench-project)
+</details>
 
----
-
-[LinkedIn](https://www.linkedin.com/in/pedromariasousa/) · [All repositories](https://github.com/PedroMariaSousa8?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/pedromariasousa/) · [Public repositories](https://github.com/PedroMariaSousa8?tab=repositories)
