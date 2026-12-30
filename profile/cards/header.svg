@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="198" viewBox="0 0 1000 198" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<title>Pedro Sousa. Student in Cascais, Portugal. Open data, civic projects and Model UN.</title>
+<rect width="1000" height="198" rx="14" fill="#151c24"/>
+<defs>
+<pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="6.5" cy="6.5" r="4.3" fill="#ecf1fc"/></pattern>
+<linearGradient id="light" x1="0%" y1="0%" x2="95%" y2="45%" gradientUnits="objectBoundingBox">
+<stop offset="0" stop-color="#151c24"/><stop offset=".43" stop-color="#151c24" stop-opacity=".96"/><stop offset=".7" stop-color="#151c24" stop-opacity=".65"/><stop offset=".95" stop-color="#151c24" stop-opacity="0"/></linearGradient>
+<clipPath id="bounds"><rect x="550" width="450" height="198" rx="14"/></clipPath></defs>
+<g clip-path="url(#bounds)">
+<g opacity=".18"><rect x="550" y="0" width="450" height="198" rx="0" fill="url(#dots)"/></g>
+<g class="tide"><path fill="url(#dots)" opacity="0.14" d="M518 -35h400l-185 340h-400z" transform="translate(145 0)"/><path fill="url(#dots)" opacity="0.28" d="M578 -35h400l-185 340h-400z" transform="translate(170 0)"/><path fill="url(#dots)" opacity="0.59" d="M638 -35h400l-185 340h-400z" transform="translate(195 0)"/><path fill="url(#dots)" opacity="0.94" d="M698 -35h400l-185 340h-400z" transform="translate(220 0)"/></g>
+<rect x="549" y="0" width="451" height="198" rx="0" fill="url(#light)"/></g><style>@media (prefers-reduced-motion:no-preference){.tide{animation:swell 9s ease-in-out alternate infinite}@keyframes swell{from{transform:translateX(-22px)}to{transform:translateX(26px)}}}</style>
+<text x="39" y="79" fill="#f5f8fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="47" font-weight="600" letter-spacing="-1.65">Pedro Sousa</text><text x="41" y="124" fill="#c4ccd5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="400" letter-spacing="-0.25">Student in Cascais, Portugal.</text><text x="41" y="156" fill="#c4ccd5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="400" letter-spacing="-0.25">Open data, civic projects and Model UN.</text>
+</svg>
